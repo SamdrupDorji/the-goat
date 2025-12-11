@@ -1,0 +1,28 @@
+# Database
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=videoeditor
+DB_USER=admin
+DB_PASSWORD=your_password
+
+# Redis
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# AWS S3
+AWS_ACCESS_KEY_ID=your_access_key
+AWS_SECRET_ACCESS_KEY=your_secret_key
+AWS_REGION=us-east-1
+S3_BUCKET=your-video-bucket
+
+# JWT
+JWT_SECRET=your_jwt_secret_here
+JWT_EXPIRE=7d
+
+# AI Services
+OPENAI_API_KEY=your_openai_key
+STABILITY_API_KEY=your_stability_key
+
+# Video Processing
+FFMPEG_PATH=/usr/bin/ffmpeg
+MAX_UPLOAD_SIZE=500MB
